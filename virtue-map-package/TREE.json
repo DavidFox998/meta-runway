@@ -1,0 +1,1019 @@
+{
+ "corpus": {
+  "manifest_sha256_of_sorted_file_hashes": "a7d09e3de484162b33d1f6d0ac4063f580ae37e8aa5614272b44e2e4998130ba",
+  "repo": "github.com/DavidFox998/morningstar-project",
+  "scripture_tree_hash": "00f105bd9f43ebf1a10c312bd9188f4ecb2ffc18",
+  "value_tables": "frozen v1 (2026-11-27)"
+ },
+ "structural_sets": [
+  {
+   "control": {
+    "note": "gold at the +1, in the wisemen's verse",
+    "ref": "Matthew 2:11",
+    "words": {
+     "χρυσόν": 1420
+    }
+   },
+   "name": "John 6 triple",
+   "steps": [
+    {
+     "refs": [
+      "John 6:9",
+      "John 6:10",
+      "John 6:12",
+      "John 6:13"
+     ],
+     "step": "feeding"
+    },
+    {
+     "refs": [
+      "John 6:19"
+     ],
+     "step": "crossing"
+    },
+    {
+     "refs": [
+      "John 6:21"
+     ],
+     "step": "arrival",
+     "words": {
+      "εὐθέως": 1419
+     }
+    }
+   ]
+  },
+  {
+   "name": "openings of the three books",
+   "note": "Genesis 1:1 and John 1:1 share the opening words (in the beginning / ἐν ἀρχῇ) — a text-level link; the three totals differ and are shown unsmoothed: 2701, 3617, 786",
+   "refs": [
+    {
+     "book": "Tanakh",
+     "ref": "Genesis 1:1",
+     "verse_total": 2701
+    },
+    {
+     "book": "NT",
+     "ref": "John 1:1",
+     "verse_total": 3617
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "1:1 (Al-Fatiha)",
+     "verse_total": 786
+    }
+   ]
+  }
+ ],
+ "tree": "virtue-map x scripture, grown from pins of 2026-12-06",
+ "virtues": [
+  {
+   "cross_book_links": [
+    {
+     "from": "Habakkuk 2:4 (Tanakh, 1983)",
+     "note": "same sentence carried across books; values differ, shown as they are",
+     "to": "Romans 1:17 (NT, 10778)",
+     "type": "quotation"
+    }
+   ],
+   "pins": [
+    {
+     "book": "NT",
+     "ref": "Luke 6:37",
+     "role": "the gate verse",
+     "verse_total": 5690,
+     "words": {
+      "κρίνετε": 490
+     }
+    },
+    {
+     "book": "NT",
+     "clauses": {
+      "ᾧ γὰρ μέτρῳ μετρεῖτε ἀντιμετρηθήσεται ὑμῖν": 4761
+     },
+     "ref": "Luke 6:38",
+     "role": "measure-for-measure, Luke's form",
+     "verse_total": 14653
+    },
+    {
+     "book": "NT",
+     "clauses": {
+      "ἐν ᾧ μέτρῳ μετρεῖτε μετρηθήσεται ὑμῖν": 4351
+     },
+     "ref": "Matthew 7:2",
+     "role": "the measure clause, verbatim form",
+     "verse_total": 6878
+    },
+    {
+     "book": "NT",
+     "clauses": {
+      "ἐν ᾧ μέτρῳ μετρεῖτε μετρηθήσεται ὑμῖν": 4351
+     },
+     "ref": "Mark 4:24",
+     "role": "the identical clause, second witness",
+     "verse_total": 8818
+    },
+    {
+     "book": "NT",
+     "ref": "Matthew 7:1",
+     "role": "the command, first occurrence",
+     "verse_total": 1099,
+     "words": {
+      "κρίνετε": 490
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "John 7:24",
+     "role": "the command, twice in one verse",
+     "verse_total": 3085,
+     "words": {
+      "κρίνετε": [
+       490,
+       490
+      ]
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "John 6:21",
+     "role": "the arrival; the hub verse",
+     "verse_total": 6772,
+     "words": {
+      "εὐθέως": 1419
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "John 1:14",
+     "role": "the Word became flesh",
+     "verse_total": 9904
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Habakkuk 2:4",
+     "role": "the just shall live by his faith",
+     "verse_total": 1983
+    },
+    {
+     "book": "NT",
+     "ref": "Romans 1:17",
+     "role": "quotation of Habakkuk 2:4",
+     "verse_total": 10778
+    }
+   ],
+   "quran_link": "NO LINK — not examined at value level in this batch; not invented",
+   "virtue": "Faith"
+  },
+  {
+   "virtue": "Honesty",
+   "map_row": 1,
+   "pins": [
+    {
+     "book": "Tanakh",
+     "ref": "Zechariah 8:16",
+     "verse_total": 5509,
+     "words": {
+      "אמת": [
+       441,
+       441
+      ]
+     },
+     "role": "the command: speak truth to one another; truth and peace in your gates — the truth-word twice in one verse"
+    },
+    {
+     "book": "NT",
+     "ref": "Ephesians 4:25",
+     "verse_total": 7911,
+     "words": {
+      "ἀληθειαν": 114
+     },
+     "role": "putting away falsehood, speak truth each with his neighbor"
+    },
+    {
+     "book": "NT",
+     "ref": "John 8:32",
+     "verse_total": 4088,
+     "words": {
+      "ἀληθειαν": 114,
+      "ἀλήθεια": 64
+     },
+     "role": "you will know the truth, and the truth will set you free"
+    },
+    {
+     "book": "NT",
+     "ref": "John 1:14",
+     "verse_total": 9904,
+     "words": {
+      "ἀληθείας": 264
+     },
+     "role": "full of grace and truth — shared verse with Faith's pin"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "9:119",
+     "verse_total": 1976,
+     "words": {
+      "الصادقين": 286
+     },
+     "role": "be with the truthful"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "2:42",
+     "verse_total": 2855,
+     "words": {
+      "الحق": [
+       139,
+       139
+      ]
+     },
+     "role": "do not clothe the truth in falsehood, nor conceal the truth while you know"
+    }
+   ],
+   "cross_book_links": [
+    {
+     "type": "allusion",
+     "from": "Zechariah 8:16 (Tanakh, 5509)",
+     "to": "Ephesians 4:25 (NT, 7911)",
+     "note": "same command in the same wording shape: speak truth, each with his fellow/neighbor"
+    },
+    {
+     "type": "shared verse",
+     "from": "John 1:14 (Honesty pin)",
+     "to": "John 1:14 (Faith pin)",
+     "note": "one verse carries both pins: the Word became flesh (Faith) and full of grace and truth (Honesty)"
+    }
+   ],
+   "quran_link": "PINS PRESENT, TEXTUAL LINK: NO LINK — the Quran pins are the same command in the Quran's own words; no quotation or textual link to the Tanakh/NT pins exists in the text, and none is invented"
+  },
+  {
+   "virtue": "Integrity",
+   "map_row": 2,
+   "pins": [
+    {
+     "book": "Tanakh",
+     "ref": "Deuteronomy 18:13",
+     "verse_total": 1112,
+     "words": {
+      "תמים": 490
+     },
+     "role": "be whole (tamim) with the LORD your God — undividedness as the command; the verse is five words"
+    },
+    {
+     "book": "NT",
+     "ref": "Matthew 5:37",
+     "verse_total": 9261,
+     "words": {
+      "ναι": [
+       61,
+       61
+      ],
+      "ου": [
+       470,
+       470
+      ]
+     },
+     "role": "let your word be yes yes, no no — the stated word binds; anything beyond is from evil"
+    },
+    {
+     "book": "NT",
+     "ref": "Matthew 6:22",
+     "verse_total": 12983,
+     "words": {
+      "ἁπλοῦς": 781
+     },
+     "role": "if your eye is single (haplous, undivided), your whole body is full of light — wholeness follows undividedness"
+    },
+    {
+     "book": "NT",
+     "ref": "James 5:12",
+     "verse_total": 12966,
+     "words": {
+      "ναι": [
+       61,
+       61
+      ]
+     },
+     "role": "the yes-yes formula restated — echo of Matthew 5:37"
+    },
+    {
+     "book": "NT",
+     "ref": "James 1:8",
+     "verse_total": 6120,
+     "words": {
+      "δίψυχος": 1984
+     },
+     "role": "the counterfeit named in text: the double-souled man, unstable in all his ways"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "61:2",
+     "verse_total": 2287,
+     "words": {
+      "تقولون": 592,
+      "تفعلون": 636
+     },
+     "role": "why do you say what you do not do — the claim-reality gap named as a question"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "61:3",
+     "verse_total": 2255,
+     "words": {
+      "تفعلون": 636
+     },
+     "role": "greatly hateful to Allah that you say what you do not do — the same gap named as a verdict"
+    }
+   ],
+   "cross_book_links": [
+    {
+     "type": "echo (intra-NT)",
+     "from": "Matthew 5:37",
+     "to": "James 5:12",
+     "note": "the yes-yes formula restated verbatim in shape; ναι = 61 at both"
+    }
+   ],
+   "quran_link": "PINS PRESENT, TEXTUAL LINK: NO LINK — the Quran pins state the same behaviour in the Quran's own words; no quotation or textual link exists in the text, and none is invented",
+   "tanakh_nt_link": "NO LINK (textual) — Deuteronomy's wholeness command and Matthew's binding word are the same behaviour in each book's own words; no quotation connects them in the text",
+   "coincidence_note": "תמים (Deut 18:13) = 490 and κρίνετε (Faith's gate word) = 490 — same value, different books, languages, virtues. Recorded as coincidence, not a link, not a derivation."
+  },
+  {
+   "virtue": "Fidelity",
+   "map_row": 3,
+   "pins": [
+    {
+     "book": "Tanakh",
+     "ref": "2 Samuel 12:7",
+     "verse_total": 5056,
+     "words": {
+      "אתה": 406,
+      "האיש": 316
+     },
+     "role": "Nathan to the king: 'You are the man' — the correction delivered so the principal convicts himself; dissent on the record"
+    },
+    {
+     "book": "Tanakh",
+     "ref": "1 Kings 22:14",
+     "verse_total": 2256,
+     "words": {
+      "חי": 18,
+      "אדבר": 207
+     },
+     "role": "Micaiah, against 400 agreeing prophets: 'What the LORD says to me, that I will speak' — the correction not traded for approval; the counterfeit (sycophancy) stands in the same chapter, 400 strong"
+    },
+    {
+     "book": "NT",
+     "ref": "Mark 6:18",
+     "verse_total": 9154,
+     "words": {
+      "ουκ": 490,
+      "ἔξεστιν": 630
+     },
+     "role": "John to Herod: 'It is not lawful for you' — imperfect tense: he kept saying it; the correction repeated until it cost his head"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "4:135",
+     "verse_total": 9866,
+     "words": {
+      "بالقسط": 202
+     },
+     "role": "stand firm in justice, witnesses for Allah, even against yourselves or your parents — dissent against one's own side, as a command"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "19:42",
+     "verse_total": 3999,
+     "words": {
+      "ابت": 403,
+      "تعبد": 476
+     },
+     "role": "Ibrahim to his father: 'Why do you worship what does not hear?' — dissent against the first principal a person has"
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "NO LINK (textual) — no quotation connects the pins across books; the same behaviour stands in each book's own scene. None invented.",
+   "coincidence_note": "ουκ (Mark 6:18, the dissent's 'not') = 490 — the third 490 on record, with κρίνετε (Faith) and תמים (Integrity). Three different books, three languages, three virtues. Recorded as coincidence, not a link, not a derivation."
+  },
+  {
+   "virtue": "Transparency",
+   "map_row": 5,
+   "pins": [
+    {
+     "book": "Tanakh",
+     "ref": "Joshua 4:7",
+     "verse_total": 6266,
+     "words": {
+      "האבנים": 108,
+      "לזכרון": 313
+     },
+     "role": "the stones taken from the Jordan during the crossing itself, set up as a memorial forever — a record generated by the event, replayed when the children ask"
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Joshua 24:27",
+     "verse_total": 5643,
+     "words": {
+      "האבן": 58,
+      "לעדה": [
+       109,
+       109
+      ]
+     },
+     "role": "'this stone shall be a witness among us, for it has heard all the words of the LORD' — the record that was present at the event, named as witness twice"
+    },
+    {
+     "book": "NT",
+     "ref": "John 21:24",
+     "verse_total": 11868,
+     "words": {
+      "μαρτυρων": 1791
+     },
+     "role": "'this is the disciple who testifies to these things and wrote them; we know his testimony is true' — the record made by the one who was there"
+    },
+    {
+     "book": "NT",
+     "ref": "Revelation 20:12",
+     "verse_total": 20519,
+     "words": {
+      "βιβλια": 55,
+      "βιβλιον": 174
+     },
+     "role": "'the books were opened; the dead were judged by what was written in the books, according to their works' — every claim measured against records that predate the judgment"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "18:49",
+     "verse_total": 10543,
+     "words": {
+      "الكتاب": [
+       454,
+       454
+      ],
+      "احصاها": 106
+     },
+     "role": "'what is this Book, that leaves nothing small or great except it has counted it? And they found what they did, present' — replay completeness stated in the text"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "82:11",
+     "verse_total": 745,
+     "words": {
+      "كراما": 262,
+      "كاتبين": 483
+     },
+     "role": "the whole ayah is two words: 'noble recorders' — the recording done at the time, by keepers set over the events (82:10-12)"
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "NO LINK (textual) — no quotation connects the pins across books; each book keeps its own record-form (stones, books, the Book). None invented."
+  },
+  {
+   "virtue": "Accountability",
+   "map_row": 6,
+   "pins": [
+    {
+     "book": "Tanakh",
+     "ref": "Numbers 5:7",
+     "verse_total": 6193,
+     "words": {
+      "והתודו": 427,
+      "והשיב": 323
+     },
+     "role": "confess the sin AND restore the wrong in full, adding its fifth — the correction legislated as a state transition, priced, not a sentiment"
+    },
+    {
+     "book": "NT",
+     "ref": "Luke 19:8",
+     "verse_total": 17617,
+     "words": {
+      "αποδιδωμι": 1019,
+      "τετραπλουν": 1336
+     },
+     "role": "Zacchaeus, standing: half to the poor, and 'if I defrauded anyone, I restore fourfold' — the apology executed as a transaction on the spot"
+    },
+    {
+     "book": "NT",
+     "ref": "Acts 19:19",
+     "verse_total": 16388,
+     "words": {
+      "βιβλους": 714
+     },
+     "role": "the magic books burned publicly, 'and they counted up their prices: fifty thousand pieces of silver' — a public, irreversible transition with the amount entered in the record"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "3:135",
+     "verse_total": 10205,
+     "words": {
+      "يصروا": 307
+     },
+     "role": "those who wrong themselves, remember Allah, seek forgiveness — 'and do not persist in what they did, knowing' — non-recurrence written into the repentance itself"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "2:160",
+     "verse_total": 2948,
+     "words": {
+      "واصلحوا": 142,
+      "وبينوا": 75
+     },
+     "role": "'except those who repent and amend and make clear — those I accept' — amendment (state change) and disclosure as named conditions of acceptance"
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "NO LINK (textual) — no quotation connects the pins across books; each book states the same behaviour in its own legal/narrative form. None invented."
+  },
+  {
+   "virtue": "Candor",
+   "map_row": 7,
+   "pins": [
+    {
+     "book": "Tanakh",
+     "ref": "Ezekiel 33:8",
+     "verse_total": 6160,
+     "words": {
+      "להזהיר": 257
+     },
+     "role": "the watchman charge: say to the wicked 'you shall surely die' — if you do not speak to warn him, his blood is required at your hand; the warning must carry its content, and the price of silence is named in the open"
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Leviticus 19:17",
+     "verse_total": 3574,
+     "words": {
+      "הוכח": 39,
+      "תוכיח": 444
+     },
+     "role": "'you shall not hate your brother in your heart; you shall surely rebuke your neighbour' — the doubled verb legislates against the silent counterfeit: the fault is spoken, not carried"
+    },
+    {
+     "book": "NT",
+     "ref": "Matthew 18:15",
+     "verse_total": 11252,
+     "words": {
+      "ελεγξον": 223
+     },
+     "role": "'go and tell him his fault, between you and him alone' — the fault named specifically, to the person himself, first-hand"
+    },
+    {
+     "book": "NT",
+     "ref": "Acts 20:27",
+     "verse_total": 5639,
+     "words": {
+      "υπεστειλαμην": 1129
+     },
+     "role": "Paul: 'I did not shrink from declaring to you the whole counsel of God' — the refusal to omit; nothing withheld, the whole content named"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "7:164",
+     "verse_total": 7428,
+     "words": {
+      "معذره": 1015
+     },
+     "role": "asked 'why preach to a people Allah will destroy?', the warners state their grounds in the open: 'an excuse before your Lord, and perhaps they may fear' — the warning given with its reason named, against the vague shrug"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "31:17",
+     "verse_total": 3420,
+     "words": {
+      "بالمعروف": 429,
+      "وانه": 62
+     },
+     "role": "Luqman to his son: 'enjoin what is right and forbid what is wrong, and be patient over what befalls you' — the named practice taught as instruction, with its cost stated"
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "NO LINK (textual) — no quotation connects the pins across books; each book states the named refusal in its own form. None invented."
+  },
+  {
+   "virtue": "Stewardship",
+   "map_row": 8,
+   "pins": [
+    {
+     "book": "Tanakh",
+     "ref": "Malachi 3:10",
+     "verse_total": 7172,
+     "words": {
+      "הביאו": 24,
+      "ובחנוני": 132
+     },
+     "role": "'bring the full tithe into the storehouse... and test me in this' — the accounting demanded in full, with a measurable outcome proposed as the test"
+    },
+    {
+     "book": "NT",
+     "ref": "Luke 16:2",
+     "verse_total": 12401,
+     "words": {
+      "λογον": 223,
+      "οικονομιας": 541
+     },
+     "role": "'give the account of your stewardship, for you can no longer be steward' — the virtue's own word, and the demand is for the rendered account, the logon"
+    },
+    {
+     "book": "NT",
+     "ref": "Matthew 25:20",
+     "verse_total": 10952,
+     "words": {
+      "εκερδησα": 343
+     },
+     "role": "the five-talent servant closes his block of work with both numbers spoken: 'you delivered me five talents; look, I have gained five talents more' — the measured delta, rendered"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "2:30",
+     "verse_total": 6148,
+     "words": {
+      "خليفه": 725
+     },
+     "role": "'I will make upon the earth a steward' — the charge itself; the office named before any accounting is demanded under it"
+    },
+    {
+     "book": "Quran (simple)",
+     "ref": "99:7",
+     "verse_total": 2922,
+     "words": {
+      "مثقال": 671,
+      "ذره": 905
+     },
+     "role": "'whoever does an atom's weight of good will see it' — the accounting at the smallest unit the ledger resolves; nothing moves below measurement"
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "NO LINK (textual) — no quotation connects the pins across books; each book states outcome accounting in its own form. None invented."
+  },
+  {
+   "cross_book_links": [],
+   "pins": [
+    {
+     "book": "NT",
+     "ref": "1 Corinthians 13:12",
+     "role": "now I know in part; total is a corpus registry build anchor",
+     "verse_total": 13908
+    },
+    {
+     "book": "NT",
+     "ref": "1 Corinthians 13:11",
+     "role": "companion anchor verse",
+     "verse_total": 10093
+    }
+   ],
+   "quran_link": "NO LINK — not examined in this batch",
+   "virtue": "Humility"
+  },
+  {
+   "virtue": "Forgiveness",
+   "map_row": 10,
+   "pins": [
+    {
+     "book": "NT",
+     "ref": "Luke 6:37",
+     "verse_total": 5690,
+     "words": {
+      "απολυετε": 891
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "Matthew 6:14",
+     "verse_total": 10505,
+     "words": {
+      "αφησει": 724
+     }
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Genesis 50:17",
+     "verse_total": 4586,
+     "words": {
+      "שא": 301
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "Colossians 3:13",
+     "verse_total": 12702,
+     "words": {
+      "χαριζομενοι": 963
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "24:22",
+     "verse_total": 7515,
+     "words": {
+      "وليعفوا": 203
+     }
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "SHARED VERSE — Luke 6:37 is also Faith's gate-verse pin: one verse carries both pins (the gate's third verb is this row's behaviour). No other textual link; none invented."
+  },
+  {
+   "virtue": "Justice",
+   "map_row": 11,
+   "pins": [
+    {
+     "book": "Tanakh",
+     "ref": "Deuteronomy 16:20",
+     "verse_total": 4441,
+     "words": {
+      "צדק": 194
+     }
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Micah 6:8",
+     "verse_total": 3475,
+     "words": {
+      "משפט": 429
+     }
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Amos 5:24",
+     "verse_total": 1362,
+     "words": {
+      "משפט": 429
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "4:135",
+     "verse_total": 9866,
+     "words": {
+      "بالقسط": 202
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "5:8",
+     "verse_total": 6535,
+     "words": {
+      "اعدلوا": 112
+     }
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "SHARED VERSE — Quran 4:135 is also a Fidelity pin (witness against yourselves). No quotation links the Tanakh and Quran pins; none invented."
+  },
+  {
+   "virtue": "Love",
+   "map_row": 12,
+   "pins": [
+    {
+     "book": "NT",
+     "ref": "1 Corinthians 13:13",
+     "verse_total": 6503,
+     "words": {
+      "αγαπη": 93
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "John 13:34",
+     "verse_total": 7120,
+     "words": {
+      "αγαπατε": 391
+     }
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Leviticus 19:18",
+     "verse_total": 2717,
+     "words": {
+      "ואהבת": 414
+     }
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Deuteronomy 6:5",
+     "verse_total": 1644,
+     "words": {
+      "ואהבת": 414
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "3:31",
+     "verse_total": 5810,
+     "words": {
+      "تحبون": 466
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "2:165",
+     "verse_total": 9236,
+     "words": {
+      "يحبونهم": 121
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "30:21",
+     "verse_total": 5178,
+     "words": {
+      "موده": 55
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "12:30",
+     "verse_total": 5561,
+     "words": {
+      "شغفها": 1386
+     }
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "NO LINK (textual) among the pins. Note, not a link: 1 Corinthians 13:13 stands in the same chapter as Humility's pins (13:11, 13:12), one and two verses before it. The Quran set is David's declared test set of 2026-11-26 (3:31 / 2:165 / 30:21 / 12:30)."
+  },
+  {
+   "virtue": "Hope",
+   "map_row": 13,
+   "pins": [
+    {
+     "book": "NT",
+     "ref": "Romans 8:24",
+     "verse_total": 4635,
+     "words": {
+      "ελπιδι": 139
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "Hebrews 11:1",
+     "verse_total": 7872,
+     "words": {
+      "ελπιζομενων": 1147
+     }
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Psalms 42:6",
+     "verse_total": 3488,
+     "words": {
+      "הוחילי": 69
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "39:53",
+     "verse_total": 6712,
+     "words": {
+      "تقنطوا": 566
+     }
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "NO LINK (textual) — Hebrews 11:1 stands at the head of the faith chapter but does not quote the Tanakh pin; none invented. Psalms 42:6 found by the declared word-search (first verse of Psalm 42 carrying הוחילי)."
+  },
+  {
+   "virtue": "Courage",
+   "map_row": 14,
+   "pins": [
+    {
+     "book": "Tanakh",
+     "ref": "Joshua 1:9",
+     "verse_total": 3721,
+     "words": {
+      "חזק": 115
+     }
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Deuteronomy 31:6",
+     "verse_total": 2751,
+     "words": {
+      "חזקו": 121
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "John 16:33",
+     "verse_total": 9560,
+     "words": {
+      "θαρσειτε": 630
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "1 Corinthians 16:13",
+     "verse_total": 3917,
+     "words": {
+      "ανδριζεσθε": 391
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "3:173",
+     "verse_total": 3512,
+     "words": {
+      "حسبنا": 121
+     }
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "NO LINK (textual) — the command stands in each book's own words; none invented."
+  },
+  {
+   "virtue": "Temperance",
+   "map_row": 15,
+   "pins": [
+    {
+     "book": "NT",
+     "ref": "Galatians 5:23",
+     "verse_total": 6491,
+     "words": {
+      "εγκρατεια": 445
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "2 Peter 1:6",
+     "verse_total": 6362,
+     "words": {
+      "εγκρατειαν": 495
+     }
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Proverbs 16:32",
+     "verse_total": 1592,
+     "words": {
+      "ומשל": 376
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "7:31",
+     "verse_total": 4174,
+     "words": {
+      "تسرفوا": 747
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "Titus 2:12",
+     "verse_total": 13571,
+     "words": {
+      "σωφρονως": 2720
+     }
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "NO LINK (textual) — none invented. Corpus orthography governs: Proverbs 16:32's word stands as ומשל in the frozen text."
+  },
+  {
+   "virtue": "Prudence",
+   "map_row": 16,
+   "pins": [
+    {
+     "book": "Tanakh",
+     "ref": "Proverbs 8:12",
+     "verse_total": 2334,
+     "words": {
+      "ערמה": 315
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "Matthew 10:16",
+     "verse_total": 12990,
+     "words": {
+      "φρονιμοι": 850
+     }
+    },
+    {
+     "book": "NT",
+     "ref": "Luke 14:28",
+     "verse_total": 10484,
+     "words": {
+      "ψηφιζει": 1240
+     }
+    },
+    {
+     "book": "Tanakh",
+     "ref": "Proverbs 22:3",
+     "verse_total": 2779,
+     "words": {
+      "ערום": 316
+     }
+    },
+    {
+     "book": "Quran",
+     "ref": "59:18",
+     "verse_total": 7034,
+     "words": {
+      "ولتنظر": 1586
+     }
+    }
+   ],
+   "cross_book_links": [],
+   "links_status": "NO LINK (textual) — none invented."
+  }
+ ]
+}
